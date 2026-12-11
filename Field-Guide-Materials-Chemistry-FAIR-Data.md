@@ -179,7 +179,7 @@ The greatest opportunity for implementing FAIR Data and semantic assets is early
 
 #### Automating Metadata and Data Collection
 
-Using semantic assets is a burdensome distraction for humans who want to focus on their work. Therefore, it is recommended that data and metadata collection be automated to the maximum extent possible.
+Using semantic assets is a burdensome distraction for humans who want to focus on their work. Therefore, it is recommended that data and metadata collection be automated to the maximum extent possible. A dataset's semantic reference should resolve to the specific version identifier (GUPRI) it was authored against.
 
 **Recommended resources for data and metadata collection:**
 
